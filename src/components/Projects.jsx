@@ -1,0 +1,91 @@
+import { motion } from "framer-motion";
+import { Github, ExternalLink } from "lucide-react";
+
+// Matches the exact project data from your original grid
+const projects = [
+  {
+    title: "Binary Tree Visualizer",
+    description: "Interactive web tool using HTML Canvas to visualize QuickSort, MergeSort, and Tree traversals with step-by-step logic.",
+    tech: ["HTML5 Canvas", "JavaScript", "CSS"],
+    githubUrl: "https://github.com/S-Rohan-Kumar/Binary-Search-Tree-Visualizer",
+    liveUrl: "https://s-rohan-kumar.github.io/Binary-Search-Tree-Visualizer/",
+  },
+  {
+    title: "CeniDiary",
+    description: "CeniDiary: Interactive movie discovery platform using React and TMDB API to search, explore, and curate personalized favorite lists with real-time data fetching.",
+    tech: ["React", "TailwindCSS", "Javascript"],
+    githubUrl: "https://github.com/S-Rohan-Kumar/CeniDiary",
+    liveUrl: "https://cenidiary.vercel.app",
+  },
+  {
+    title: "Sign_to_Speak",
+    description: "Accessibility tool converting ASL gestures to regional Indian speech using Computer Vision.",
+    tech: ["TensorFlow", "OpenCV", "Dhwani AI"],
+    githubUrl: "https://github.com/S-Rohan-Kumar/SIGN_2_SPEAK",
+    liveUrl: "#",
+  }
+];
+
+const ProjectCard = ({ title, description, tech, githubUrl, liveUrl, index }) => (
+  <motion.article
+    initial={{ opacity: 0, y: 30 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, margin: "-50px" }}
+    transition={{ 
+      duration: 0.6, 
+      delay: index * 0.15, 
+      ease: [0.16, 1, 0.3, 1] // Original easeOut logic
+    }}
+    className="glass-card p-6 md:p-8 flex flex-col h-full border border-white/10 bg-muted/5 rounded-2xl group hover:border-white/20 transition-all"
+  >
+    <div className="flex items-start justify-between mb-4">
+      <span className="font-mono text-xs text-muted-foreground/50">0{index + 1}</span>
+      <div className="w-2 h-2 rounded-full bg-primary/50 animate-pulse" />
+    </div>
+    
+    <h3 className="text-xl md:text-2xl font-semibold text-foreground mb-3 group-hover:text-primary transition-colors duration-300">
+      {title}
+    </h3>
+    
+    <p className="text-muted-foreground leading-relaxed mb-6 flex-grow text-sm md:text-base">
+      {description}
+    </p>
+    
+    <div className="flex flex-wrap gap-2 mb-8">
+      {tech.map((t) => (
+        <span key={t} className="px-2 py-1 text-[10px] font-mono text-muted-foreground/70 bg-muted/30 rounded border border-white/5 uppercase tracking-wider">
+          {t}
+        </span>
+      ))}
+    </div>
+    
+    <div className="flex gap-3 pt-4 border-t border-white/10">
+      <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 py-2.5 text-sm font-medium border border-white/10 rounded-lg hover:bg-white hover:text-black transition-all">
+        <Github size={16} /> Code
+      </a>
+      <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 py-2.5 text-sm font-medium border border-white/10 rounded-lg hover:bg-white hover:text-black transition-all">
+        <ExternalLink size={16} /> Demo
+      </a>
+    </div>
+  </motion.article>
+);
+
+export const Projects = () => (
+  <section id="projects" className="py-24 px-6 max-w-6xl mx-auto">
+    <motion.div 
+      initial={{ opacity: 0, y: 20 }} 
+      whileInView={{ opacity: 1, y: 0 }} 
+      viewport={{ once: true }} 
+      className="mb-12"
+    >
+      <h2 className="text-sm font-mono text-muted-foreground uppercase tracking-wider mb-2">Portfolio</h2>
+      <p className="text-3xl md:text-4xl font-semibold text-foreground">Featured Projects</p>
+    </motion.div>
+    
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {projects.map((p, i) => <ProjectCard key={p.title} {...p} index={i} />)}
+    </div>
+  </section>
+);
+
+export default Projects;
