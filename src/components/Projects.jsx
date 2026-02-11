@@ -12,10 +12,10 @@ const projects = [
   },
   {
     title: "CeniDiary",
-    description: "CeniDiary: Interactive movie discovery platform using React and TMDB API to search, explore, and curate personalized favorite lists with real-time data fetching.",
+    description: "CeniDiary is a high-performance, full-stack MERN application built for cinema enthusiasts. It combines the extensive TMDB database with social features, enabling users to track watch history, curate collections, write reviews, follow friends, and discover their next favorite film.",
     tech: ["React", "TailwindCSS", "Javascript"],
-    githubUrl: "https://github.com/S-Rohan-Kumar/CeniDiary",
-    liveUrl: "https://cenidiary.vercel.app",
+    githubUrl: "https://github.com/S-Rohan-Kumar/CeniDiary-V2",
+    liveUrl: "https://ceni-diary-v2.vercel.app/",
   },
   {
     title: "Sign_to_Speak",
