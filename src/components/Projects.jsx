@@ -23,7 +23,21 @@ const projects = [
     tech: ["HTML5 Canvas", "JavaScript", "CSS"],
     githubUrl: "https://github.com/S-Rohan-Kumar/Binary-Search-Tree-Visualizer",
     liveUrl: "https://s-rohan-kumar.github.io/Binary-Search-Tree-Visualizer/",
-  }
+  },
+  {
+    title: "ErrorPad",
+    description: "A lightweight, collaborative notepad application that lets users create, save, and share text pads instantly via URLs with zero authentication required.",
+    tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
+    githubUrl: "https://github.com/PRERAN001/errorpad",
+    liveUrl: "https://errorpad.vercel.app/",  
+  },
+  {
+    title: "7th Sense: AI Assistive Vision",
+    description: "A real-time assistive digital guide for the visually impaired that integrates YOLOv8 object detection, Google Gemini generative AI, and spatial audio for environmental awareness and voice navigation.",
+    tech: ["Python", "YOLOv8", "OpenCV", "Google Gemini", "OpenRouteService"],
+    githubUrl: "https://github.com/S-Rohan-Kumar/7th-sense",
+    liveUrl: "", 
+}
 ];
 
 const ProjectCard = ({ title, description, tech, githubUrl, liveUrl, index }) => (
