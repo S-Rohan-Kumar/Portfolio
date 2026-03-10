@@ -4,11 +4,11 @@ import { Github, ExternalLink } from "lucide-react";
 // Matches the exact project data from your original grid
 const projects = [
   {
-    title: "Binary Tree Visualizer",
-    description: "Interactive web tool using HTML Canvas to visualize QuickSort, MergeSort, and Tree traversals with step-by-step logic.",
-    tech: ["HTML5 Canvas", "JavaScript", "CSS"],
-    githubUrl: "https://github.com/S-Rohan-Kumar/Binary-Search-Tree-Visualizer",
-    liveUrl: "https://s-rohan-kumar.github.io/Binary-Search-Tree-Visualizer/",
+    title: "Scamazon",
+    description: "A full-stack premium e-commerce platform featuring dynamic product search, pagination, a comprehensive admin dashboard, and secure PayPal checkout.",
+    tech: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB"],
+    githubUrl: "https://github.com/S-Rohan-Kumar/Scamazon",
+    liveUrl: "https://scamazon-drkx.onrender.com",
   },
   {
     title: "CeniDiary",
@@ -18,11 +18,11 @@ const projects = [
     liveUrl: "https://ceni-diary-v2.vercel.app/",
   },
   {
-    title: "Sign_to_Speak",
-    description: "Accessibility tool converting ASL gestures to regional Indian speech using Computer Vision.",
-    tech: ["TensorFlow", "OpenCV", "Dhwani AI"],
-    githubUrl: "https://github.com/S-Rohan-Kumar/SIGN_2_SPEAK",
-    liveUrl: "#",
+    title: "Binary Tree Visualizer",
+    description: "Interactive web tool using HTML Canvas to visualize QuickSort, MergeSort, and Tree traversals with step-by-step logic.",
+    tech: ["HTML5 Canvas", "JavaScript", "CSS"],
+    githubUrl: "https://github.com/S-Rohan-Kumar/Binary-Search-Tree-Visualizer",
+    liveUrl: "https://s-rohan-kumar.github.io/Binary-Search-Tree-Visualizer/",
   }
 ];
 
